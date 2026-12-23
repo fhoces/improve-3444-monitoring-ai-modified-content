@@ -1,0 +1,4 @@
+papers 17131 distinct keywords 11377 words inside 5160 one-word keywords 2095
+Table 2 words read 100
+lost if every word inside a keyword is removed: 7 ['proactive', 'unique', 'cultural', 'strategic', 'environmental', 'instrumental', 'intelligent']
+lost if only a keyword that is itself one word is removed: 0 []

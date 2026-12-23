@@ -1,0 +1,17 @@
+iclr_2018 reviews 2784 sentences 60912 per review 21.88
+iclr_2019 reviews 4332 sentences 103044 per review 23.79
+iclr_2020 reviews 6721 sentences 160450 per review 23.87
+iclr_2021 reviews 10022 sentences 278859 per review 27.82
+iclr_2022 reviews 10202 sentences 301522 per review 29.56
+iclr_2023 reviews 14335 sentences 413109 per review 28.82
+iclr_2024 reviews 28028 sentences 707096 per review 25.23
+neurips_2021 reviews 10736 sentences 304959 per review 28.41
+neurips_2022 reviews 10330 sentences 276653 per review 26.78
+neurips_2023 reviews 15175 sentences 389879 per review 25.69
+corl_2021 reviews 558 sentences 13205 per review 23.66
+corl_2022 reviews 756 sentences 18483 per review 24.45
+corl_2023 reviews 759 sentences 24085 per review 31.73
+emnlp_2023 reviews 6413 sentences 114210 per review 17.81
+gpt4_iclr reviews 760 sentences 20370 per review 26.8
+gpt4_neurips reviews 720 sentences 18777 per review 26.08
+gpt35_iclr reviews 760 sentences 16116 per review 21.21

@@ -1,0 +1,8 @@
+variant,adjectives,corl_2022,corl_2023,emnlp_2023,iclr_2023,iclr_2024
+main,1016,2.09,3.98,8.12,0.94,5.88
+words inside keywords removed,548,1.24,3.59,10.83,0.58,6.88
+no keyword removed,1279,3.17,4.65,7.88,1.31,6.12
+no minimum count,2200,2.31,4.0,8.37,0.91,5.88
+"all adjectives, half a count added",25248,0.88,1.93,4.93,0.16,2.99
+AI reference: both conferences,1424,1.84,3.39,8.27,0.73,5.75
+AI reference: GPT-3.5,714,1.69,3.57,6.59,1.04,4.93

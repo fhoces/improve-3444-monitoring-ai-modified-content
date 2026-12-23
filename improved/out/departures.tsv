@@ -1,0 +1,5 @@
+what	why	effect on the main numbers
+Choice C6 was checked on 89 of the 100 adjectives of Table 2 before the run (11 missed in reading). Read again after the run on all 100: the chosen reading removes none, the wider one removes 7	reading slip	none, the rule is unchanged
+The keywords come from ICLR 2018 to 2022 only, the set used in the check of C6; the written plan did not name the conferences	the plan was silent; fixed before the run	not measured
+The reading that a word counts only where the tagger marks it as an adjective was in the code from the start but not named as a choice. The other reading was run afterwards (code/6_word_presence_check.py)	found in the second check	the other reading gives 4.85 for CoRL 2023 and 9.65 for EMNLP 2023; both still miss; the main numbers stay
+After the run, an expression with no effect was removed from code/1_prepare.py	tidying	none, the outputs are identical

@@ -1,0 +1,2 @@
+PASTE HERE the 100 adjectives of Table 2 of the paper (page 16), separated by spaces or line breaks, in place of this text. The list is the authors'
+and is not copied in this repository. Only steps 2 and 5 read it; the main numbers do not need it.

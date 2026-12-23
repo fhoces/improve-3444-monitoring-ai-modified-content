@@ -1,0 +1,11 @@
+choice	options	chosen	why	place in the paper
+C1 main output	range ends; one conference	both ends, CoRL 2023 6.5 and EMNLP 2023 16.9; both must match	the abstract gives the range	abstract; Table 7, page 21
+C2 human reference	ICLR 2018 to 2022	ICLR 2018 to 2022	stated	page 6 and Table 1
+C3 AI reference	GPT-4 reviews of ICLR 2022 papers; both conferences; GPT-3.5	GPT-4 reviews of ICLR 2022 papers (Kumar and others)	the paper trains on ICLR; no public copy of the authors' own GPT-4 reviews was found	page 6; Appendix F, page 42
+C4 unit	sentence; review	sentence of 2 or more words, with or without an adjective	stated	page 5; Appendix G, page 42
+C5 adjective	any tagger	NLTK perceptron tagger, tags JJ, JJR, JJS; a word counts in a sentence only where it has such a tag	tagger not stated; one already installed	section 3.1, page 4
+C6 technical keywords	one-word keywords; every word inside a keyword; none	one-word keywords of ICLR 2018 to 2022	removes none of the 89 adjectives read from Table 2; the wider reading removes 4 (see departures.tsv)	section 3.1, page 4
+C7 vocabulary	minimum counts; none; smoothing	seen in at least 5 human and 3 AI sentences	not stated; the setting of the repository named in the paper, which belongs to a later paper (src/estimation.py)	section 3.1, page 4
+C8 estimate	full sample; middle of the interval	full-sample maximum; 1,000 bootstrap samples	printed point not described; 30,000 in the paper	section 3.3, page 4; page 7
+C9 cleaning	none; same deletions on both sides	same deletions on both sides, after sentences are split	the public GPT-4 reviews lost their hyphens, commas and question marks	not in the paper
+C10 review text	free-text fields; plus ratings; plus rebuttals	free-text fields only	official reviews	Table 7, page 21

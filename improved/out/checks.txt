@@ -1,0 +1,40 @@
+CHECKS (23 December 2026). Paper against this code. Percent unless said otherwise.
+
+MAIN OUTPUT, Table 7 (page 21), both ends must be within 4 percent
+  CoRL 2023    paper 6.5    ours 3.98 (interval +/- 0.46)   band 6.24 to 6.76     MISS
+  EMNLP 2023   paper 16.9   ours 8.12 (interval +/- 0.29)   band 16.22 to 17.58   MISS
+  Second calculation from the same sentences, other code: 3.98 and 8.12.
+  VERDICT: runs and misses.
+
+VALIDATION, mixes with a known share, 0 to 25 percent. Largest error in points, paper (Table 5, page 20) / ours
+  ICLR 2023    1.7 / 1.48   PASS
+  NeurIPS 2022 1.9 / 2.85   FAIL
+  CoRL 2022    2.4 / 3.29   FAIL
+  Two of the three exceed the 2.4 points that the paper gives as its limit for all three. The GPT-4 sentences mixed in are those of NeurIPS 2022 papers.
+
+OTHER ROWS OF TABLE 7 (paper / ours)
+  NeurIPS 2021 1.6 / 2.73   NeurIPS 2022 1.9 / 2.72   NeurIPS 2023 9.1 / 5.72
+  ICLR 2023    1.6 / 0.94   ICLR 2024   10.6 / 5.88
+  CoRL 2021    2.4 / 2.13   CoRL 2022    2.4 / 2.09
+  None within 4 percent. Same direction (each conference with earlier years rises after ChatGPT) and same order of the four 2023 to 2024 conferences.
+  NeurIPS 2019 and 2020 (1.7 and 1.4 in the paper) were not computed.
+
+REVIEW COUNTS, Table 1, page 6 (paper / ours)
+  CoRL 2021 558 / 558   CoRL 2022 756 / 756   CoRL 2023 759 / 759   PASS
+  EMNLP 2023 6,419 / 6,413   6 fewer
+  ICLR 2018 2,930 / 2,784   2019 4,764 / 4,332   2020 7,772 / 6,721   2021 11,505 / 10,022   2022 13,161 / 10,202   5 to 22 percent fewer
+  ICLR 2023 18,564 / 14,335   ICLR 2024 27,992 / 28,028
+  NeurIPS 2021 10,217 / 10,736   2022 9,780 / 10,330   2023 14,389 / 15,175
+
+ADJECTIVES, Table 2, page 16 (100 printed)
+  52 are in our vocabulary, all 52 used more by GPT-4 than by reviewers in our references; 21 are among our 100 most AI-leaning.
+
+VARIANTS (CoRL 2023, EMNLP 2023), fixed before the run, none chosen
+  main 3.98, 8.12 | words inside keywords removed 3.59, 10.83 | no keyword removed 4.65, 7.88 | no minimum count 4.00, 8.37
+  half a count added 1.93, 4.93 | GPT-4 reviews of both conferences 3.39, 8.27 | GPT-3.5 reviews 3.57, 6.59 (paper with GPT-3.5, Table 30: 8.5, 24.0)
+  All miss both ends.
+ADDED AFTER THE RUN, by the second check
+  An adjective counts whenever the word is in the sentence, whatever its tag: 4.85, 9.65. Misses both ends.
+
+THE PAPER'S TABLES
+  Table 18 (page 32, model trained on whole documents) and Table 30 (page 39, model trained on GPT-3.5 reviews) print the same numbers.
