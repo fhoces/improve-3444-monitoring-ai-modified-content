@@ -5,8 +5,8 @@
 | Study | Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews |
 | Authors | Weixin Liang, Zachary Izzo, Yaohui Zhang, Haley Lepp, Hancheng Cao, Xuandong Zhao, Lingjiao Chen, Haotian Ye, Sheng Liu, Zhi Huang, Daniel A. McFarland, James Y. Zou, 2024 |
 | Version used | arXiv version 4, May 2026: https://arxiv.org/abs/2403.07183 (same main table as the ICML 2024 edition). Page numbers are those of this file |
-| Census score before | 3 of 7: method described in detail; the repository that the paper names holds the files of a later paper and none of this one |
-| Census score after | 5 of 7: the whole chain runs and the main output does not match; marks "our code; stand-in data" |
+| Census score before | 2 of 6: method described in detail; the repository that the paper names holds the files of a later paper and none of this one |
+| Census score after | 4 of 6: the whole chain runs and the main output does not match; marks "our code; stand-in data" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6: one agent for the plan, code and checks, another for the second check, under the census project's improvement protocol |
 | Cost | 5.48 dollars at API list prices: 3.42 for the searches, the code and its checks and 2.06 for the second check and this repository |
